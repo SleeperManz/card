@@ -1,0 +1,1 @@
+Place your background, cover, avatar and portfolio images in this folder. Set their paths in js/data.js.

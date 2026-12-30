@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#21152a" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Sleeper Manz — Commission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="site-background" aria-hidden="true"></div>
+  <div class="commission-status" id="commissionStatus">COMMISSION OPEN!</div>
+
+  <main class="card-shell">
+    <header class="profile-header">
+      <div class="cover-placeholder image-placeholder" id="coverImage">
+        <span class="placeholder-label">COVER IMAGE PLACEHOLDER</span>
+      </div>
+      <div class="profile-avatar image-placeholder" id="avatarImage">
+        <span class="placeholder-label">AVATAR</span>
+      </div>
+      <div class="profile-heading">
+        <h1 id="artistName">ZNAW</h1>
+        <p id="brandName">SLEEPER MANZ</p>
+      </div>
+    </header>
+
+    <nav class="tab-nav" aria-label="Main navigation">
+      <button class="tab-button active" data-tab="links">IMPORTANT LINKS</button>
+      <button class="tab-button" data-tab="portfolio">PORTFOLIO</button>
+      <button class="tab-button" data-tab="prices">PRICE LIST</button>
+    </nav>
+
+    <section class="tab-panel active" id="panel-links" aria-labelledby="links">
+      <p class="intro" id="introText"></p>
+      <div class="social-links" id="socialLinks"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-portfolio" aria-labelledby="portfolio">
+      <div id="portfolioContent"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-prices" aria-labelledby="prices">
+      <p class="payment-note" id="paymentNote"></p>
+      <button class="tos-open-button" id="openTos">TERMS OF SERVICES</button>
+      <div class="draw-columns" id="drawRules"></div>
+      <div id="priceContent"></div>
+      <p class="pricing-footnote" id="pricingFootnote"></p>
+    </section>
+
+    <footer class="card-footer" id="footerText"></footer>
+  </main>
+
+  <div class="modal-backdrop" id="tosModal" aria-hidden="true">
+    <section class="tos-modal" role="dialog" aria-modal="true" aria-labelledby="tosTitle">
+      <button class="modal-close" id="closeTos" aria-label="Close terms">×</button>
+      <h2 id="tosTitle">TERMS OF SERVICES</h2>
+      <p class="tos-intro" id="tosIntro"></p>
+      <div id="tosContent"></div>
+      <p class="last-updated" id="lastUpdated"></p>
+    </section>
+  </div>
+
+  <div class="lightbox-backdrop" id="portfolioLightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close image preview">×</button>
+    <img class="lightbox-image" id="lightboxImage" src="" alt="Portfolio preview">
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
