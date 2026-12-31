@@ -10,7 +10,7 @@ const SITE_DATA = {
   images: {
     background: "assets/znaw shop.webp",
     cover: "assets/ZNAW_Illustration_2.png",
-    avatar: "assets/illust Z koko.webp"
+    avatar: "assets/illust Z Koko cut.webp"
   },
   intro: "Hi there! I'm an artist and animator. You can check out my work here, and if you're interested, feel free to reach me on my social media for more art updates.",
   links: [
