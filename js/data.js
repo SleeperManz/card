@@ -9,8 +9,8 @@ const SITE_DATA = {
   brandName: "SLEEPER MANZ",
   images: {
     background: "assets/znaw shop.webp",
-    cover: "assets/illustration.png",
-    avatar: "assets/illust Z Koko cut.webp"
+    cover: "assets/ZNAW_Illustration_2.png",
+    avatar: "assets/illust Z koko.webp"
   },
   intro: "Hi there! I'm an artist and animator. You can check out my work here, and if you're interested, feel free to reach me on my social media for more art updates.",
   links: [
@@ -18,8 +18,8 @@ const SITE_DATA = {
     { label: "INSTAGRAM", icon: "assets/icon-instagram.svg", url: "https://www.instagram.com/sleepermanz_/" },
     { label: "YOUTUBE", icon: "assets/icon-youtube.svg", url: "https://www.youtube.com/@SleeperManz" },
     { label: "TIKTOK", icon: "assets/icon-tiktok.svg", url: "https://www.tiktok.com/@znaw_std" },
-    { label: "BEHANCE", icon: "assets/icon-behance.svg", url: "https://www.behance.net/sleepermanz_" },
-    { label: "X", icon: "assets/icon-x.svg", url: "https://twitter.com/sleepermanz" },
+    { label: "X", icon: "assets/icon-x.svg", url: "https://x.com/SleeperManz_" },
+    { label: "BEHANCE", icon: "assets/icon-behance.svg", url: "https://behance.net/" },
     { label: "WEB", icon: "assets/icon-web.svg", url: "#" }
   ],
   portfolio: [
@@ -37,12 +37,12 @@ const SITE_DATA = {
         { label: "Illustration 02", image: "assets/char1 side2.webp" },
         { label: "Illustration 03", image: "assets/env3.webp" },
         { label: "Illustration 04", image: "assets/golshi.webp" },
-        { label: "Illustration 05", image: "assets/miku.webp" },
-        { label: "Illustration 06", image: "assets/risu 1.webp" },
-        { label: "Illustration 07", image: "assets/hero-01.webp" },
-        { label: "Illustration 08", image: "assets/znaws.webp" },
+        { label: "Illustration 05", image: "assets/hutao.webp" },
+        { label: "Illustration 06", image: "assets/Illustration.png" },
+        { label: "Illustration 07", image: "assets/miku.webp" },
+        { label: "Illustration 08", image: "assets/risu 1.webp" },
         { label: "Illustration 09", image: "assets/gang char chibi 2.webp" },
-        { label: "Illustration 010", image: "assets/z kau sih.webp" }
+        { label: "Illustration 10", image: "assets/hero-01.webp" }
       ]
     },
     // {

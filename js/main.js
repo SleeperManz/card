@@ -147,7 +147,7 @@
           // The supplied SVG already contains the complete price table and character.
           // Render it as a single artwork to avoid duplicating its labels and prices.
           content = `<div class="character-price-art">
-            <img class="character-art-image" src="assets/Group 509.svg" alt="Character illustration price list">
+            <img class="character-art-image" src="assets/character-price-art.svg" alt="Character illustration price list">
           </div>`;
         } else {
           content = table;
