@@ -38,7 +38,7 @@ const SITE_DATA = {
         { label: "Illustration 03", image: "assets/env3.webp" },
         { label: "Illustration 04", image: "assets/golshi.webp" },
         { label: "Illustration 05", image: "assets/hutao.webp" },
-        { label: "Illustration 06", image: "assets/Illustration.png" },
+        { label: "Illustration 06", image: "assets/illustration.png" },
         { label: "Illustration 07", image: "assets/miku.webp" },
         { label: "Illustration 08", image: "assets/risu 1.webp" },
         { label: "Illustration 09", image: "assets/gang char chibi 2.webp" },
