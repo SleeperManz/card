@@ -19,8 +19,8 @@ const SITE_DATA = {
     { label: "YOUTUBE", icon: "assets/icon-youtube.svg", url: "https://www.youtube.com/@SleeperManz" },
     { label: "TIKTOK", icon: "assets/icon-tiktok.svg", url: "https://www.tiktok.com/@znaw_std" },
     { label: "X", icon: "assets/icon-x.svg", url: "https://x.com/SleeperManz_" },
-    { label: "BEHANCE", icon: "assets/icon-behance.svg", url: "https://behance.net/" },
-    { label: "WEB", icon: "assets/icon-web.svg", url: "#" }
+    { label: "BEHANCE", icon: "assets/icon-behance.svg", url: "https://www.behance.net/sleepermanz_" },
+    { label: "WEB", icon: "assets/icon-web.svg", url: "https://www.sleepermanz.web.id" }
   ],
   portfolio: [
     {
